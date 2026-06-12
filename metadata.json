@@ -1,0 +1,6 @@
+{
+  "name": "Zoom & AI Upscale",
+  "description": "Unlock 100x optical-digital zoom and professional AI-driven image upscaling to restore sub-pixel details in fine photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
